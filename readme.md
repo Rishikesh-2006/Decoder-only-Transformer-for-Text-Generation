@@ -1,1 +1,3 @@
-model - includes model after testing and debugging. the model now trains on gpu as well (might need to change for cpu inference) , model fails to learn from the data.
+v2.2.0  - 
+Model is now able to generate text
+learning is now stable
