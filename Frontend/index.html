@@ -1,0 +1,59 @@
+<!--basically hamara frontend ka html code along with guideline comments for which block of code perform which task-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Chat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <!-- Placeholder project name: change it here -->
+      <h1 class="project-name">AI Chat</h1>
+      <button id="new-chat-btn" class="new-chat-btn" type="button">+ New chat</button>
+    </aside>
+
+    <!-- Main chat area -->
+    <main class="chat">
+
+      <div id="chat-scroll" class="chat-scroll">
+        <!-- Shown until the first message is sent -->
+        <section id="welcome" class="welcome">
+          <h2 class="welcome-title">How can I help you today?</h2>
+          <p class="welcome-text">Type a message below to start a conversation.</p>
+        </section>
+
+        <!-- Messages are added here by script.js -->
+        <div id="messages" class="messages" aria-live="polite"></div>
+      </div>
+
+      <!-- Input area -->
+      <form id="chat-form" class="input-area" autocomplete="off">
+        <div class="input-box">
+          <textarea
+            id="message-input"
+            class="message-input"
+            rows="1"
+            placeholder="Send a message"
+            aria-label="Message"
+          ></textarea>
+          <button id="send-btn" class="send-btn" type="submit">Send</button>
+        </div>
+        <p class="input-hint">Enter to send, Shift + Enter for a new line.</p>
+      </form>
+
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
