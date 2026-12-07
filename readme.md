@@ -1,6 +1,3 @@
-v2.2.2  - 
+v2.3.0  - 
 model-
-trained model on MCQ type question on kaggle notebook
-updated with average training loss graph 
-new and stronger model weights saved and tested
-model is still likely to predicts same words in a row 
+Model structure has been improved .Implementation of the temperature mechanism for the model along with selection of suitable temperature value balancing model creativity and logic in text generation.
