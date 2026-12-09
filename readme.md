@@ -1,3 +1,3 @@
-v2.3.0  - 
+v2.4.0  - 
 model-
-Model structure has been improved .Implementation of the temperature mechanism for the model along with selection of suitable temperature value balancing model creativity and logic in text generation.
+Model structure has been further improved, now the model parameters can be set through the model objects.New "temperature" concept applied to the inference logic of the model for better predeictions. New inference class to ensure easy use of model with or without loaded weights.
