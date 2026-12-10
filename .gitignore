@@ -1,1 +1,4 @@
 gptenv
+__pycache__/
+*.pyc
+venv/
