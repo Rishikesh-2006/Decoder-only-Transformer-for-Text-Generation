@@ -1,3 +1,3 @@
-v2.3.0  - 
+v2.4.1  - 
 model-
-Model structure has been improved .Implementation of the temperature mechanism for the model along with selection of suitable temperature value balancing model creativity and logic in text generation.
+added a basic model.py file for the backend.there are total of 2 new files , 'GPT_classes.py' which consists of all the classes needed for the inference to run and 'model.py' consisting of the code which runs the actual inference along with the ability to change parameters for model predictions ,
