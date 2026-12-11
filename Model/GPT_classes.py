@@ -51,11 +51,11 @@ class masked_multihead(nn.Module):
             dot_product /= self.rdk
 
             
-            mask = torch.triu(torch.ones_like(dot_product,device = embedding.device),diagonal=1).bool() 
-            dot_product = dot_product.masked_fill(mask,float('-inf'))
+            mask = torch.triu(torch.ones_like(dot_product,device = embedding.device),diagonal=1).bool().to(embedding.device) 
+            dot_product = dot_product.masked_fill(mask,float('-inf')).to(embedding.device)
             
-            dot_product = self.softmax(dot_product)
-            final_embed.append(torch.matmul(dot_product , v_embed))
+            dot_product = self.softmax(dot_product).to(embedding.device) 
+            final_embed.append(torch.matmul(dot_product , v_embed)) 
 
         batch = final_embed[0].size(0)
         divided_dim = final_embed[0].size(-2)
@@ -64,7 +64,7 @@ class masked_multihead(nn.Module):
         for embed in final_embed:
             final_tensor = torch.cat([final_tensor,embed],dim = -1)
 
-        final_output = self.final_weight(final_tensor)
+        final_output = self.final_weight(final_tensor).to(embedding.device) 
 
         return final_output
 
@@ -158,6 +158,8 @@ class main_GPT(nn.Module):
 
         return final_output
 
+
+    
 
 #Tokenizer
 
