@@ -23,7 +23,7 @@ print("Dictionary length = ",dict_size)
 
 loaded_model = main_GPT(dict_size,72,12,12)
 
-loaded_model.load_state_dict(torch.load("Model\saved weights\llm_weight_12_12_72_epoch_10.path",weights_only=True))
+loaded_model.load_state_dict(torch.load("Model\saved weights\llm_weight_12_12_72_epoch_15.path",weights_only=True))
 
 loaded_model.eval().to("cpu")
 
