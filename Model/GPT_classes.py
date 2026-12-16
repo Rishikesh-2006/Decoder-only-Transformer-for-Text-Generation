@@ -7,6 +7,8 @@ from math import sin , cos
 
 device = "cuda"
 #THE GPT ARCHITECTURE
+#THE GPT ARCHITECTURE
+#added dropout new architecture
 
 class masked_multihead(nn.Module):
 
@@ -84,6 +86,7 @@ class GPT(nn.Module):
         self.feed_forward = nn.Sequential(
             nn.Linear(dim,dim*4),
             nn.ReLU(),
+            nn.Dropout(p=0.4),
             nn.Linear(dim*4,dim)
                       )
 
@@ -160,7 +163,6 @@ class main_GPT(nn.Module):
 
 
     
-
 #Tokenizer
 
 #tokenizing the sentences
